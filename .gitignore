@@ -1,0 +1,21 @@
+media/
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# React / Node
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite3
+
+# System files
+.DS_Store
